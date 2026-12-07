@@ -41,7 +41,7 @@ export default function Header() {
 
         {/* Get a Quote Button */}
         <a
-          href="#contact"
+          href="contact"
           className="hidden md:block bg-purple-700 text-white px-6 py-3 rounded-lg font-semibold hover:bg-purple-900 transition duration-300"
         >
           Get a Quote

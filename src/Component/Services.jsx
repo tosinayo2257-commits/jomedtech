@@ -108,7 +108,7 @@ export default function Services() {
 
                 {/* Learn More */}
                 <a
-                  href="#contact"
+                  href="contact"
                   className="inline-flex items-center gap-2 text-purple-700 font-semibold group-hover:text-white transition"
                 >
                   Enquire Now
